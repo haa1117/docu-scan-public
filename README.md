@@ -27,6 +27,10 @@ FastAPI · spaCy · Tesseract · Elasticsearch · Vanilla JS · Docker Compose
 
 ---
 
+## Web Demo
+
+[Open the web demo](https://fw-global-orpin.vercel.app/demos/docu-scan/index.html) to try it in the browser.
+
 ## Product at a Glance
 
 | | |
@@ -76,7 +80,7 @@ Upload, OCR, NLP classification, Elasticsearch indexing, then a versioned `/api/
 - Export routes and a batch-processing route
 - Compose stack with health checks
 
-## Status & Scope
+## Scope
 
 - The screenshots come from a demo mode: a small stand-in API serves 240 fictional, seeded documents to the unmodified frontend.
 - spaCy, Tesseract and Elasticsearch were not running in the demo, and the full Docker stack could not be started locally. The OCR and NLP code is implemented but was not exercised in these captures.
